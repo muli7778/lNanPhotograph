@@ -19,18 +19,19 @@
    ============================================================ */
 const PHOTOS = {
     hero:     'photos/DSC_2793.jpg',   // 首页顶部主图
-    w1:       'photos/DSC_3239.jpg',   // 精选作品 001
+    w1:       'photos/1.jpg',   // 精选作品 001
     w2:       'photos/DSC_2820.jpg',   // 精选作品 002
-    w3:       'photos/DSC_0207.jpg',   // 精选作品 003
-    w4:       'photos/DSC_0896.jpg',   // 精选作品 004
-    w5:       'photos/2024-07-04.jpg', // 精选作品 005
-    w6:       'photos/DSC_5910.jpg',   // 精选作品 006
-    w7:       'photos/DSC_2821.JPG',   // 精选作品 007
+    w3:       'photos/3.jpg',   // 精选作品 003
+    w4:       'photos/DSC_5539.jpg',   // 精选作品 004
+    w5:       'photos/DSC_5526.JPG', // 精选作品 005
+    w6:       'photos/DSC_7413.jpg',   // 精选作品 006
+    w7:       'photos/DSC_0384.JPG',   // 精选作品 007
     w8:       'photos/DSC_7382.jpg',   // 精选作品 008
-    w9:       'photos/DSC_7413.jpg',   // 精选作品 009
+    w9:       'photos/DSC_3239.jpg',   // 精选作品 009
     w10:      'photos/DSC_3382.jpg',   // 精选作品 010
-    portrait: 'photos/DSC_5165.jpg',   // 关于我肖像
+    portrait: 'photos/DSC_8790.NEF',   // 关于我肖像
 };
+
 
 /* ============================================================
    ★★★ 抖音作品配置区 —— 每个对象对应一张作品卡片 ★★★
@@ -46,7 +47,7 @@ const PHOTOS = {
    ============================================================ */
 const DOUYIN_WORKS = [
     { link: '', cover: 'photos/DSC_7006.jpg', title: '枫叶' },
-    { link: '', cover: 'photos/DSC_9971.jpg', title: '登山' },
+    { link: '', cover: 'photos/4.jpg', title: '登山' },
     { link: '', cover: 'photos/DSC_0612.JPG', title: '日出' },
     { link: '', cover: 'photos/DSC_0384.jpg', title: '东山岛' },
 ];

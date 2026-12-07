@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lNan — 摄影作品集</title>
+    <meta name="description" content="lNan 的个人摄影作品集。风光、人文、星空，用镜头定格时间。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 预加载幕布 -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-center">
+            <div class="preloader-logo">lNan<span>.</span></div>
+            <div class="preloader-counter" id="preloader-counter">00</div>
+        </div>
+        <div class="preloader-line" id="preloader-line"></div>
+    </div>
+
+    <!-- 导航 -->
+    <header class="site-header" id="site-header">
+        <a href="#top" class="site-logo" data-cursor="link">lNan<span>.</span></a>
+        <nav class="site-nav">
+            <a href="#works" class="nav-item" data-cursor="link"><span class="nav-num">01</span>作品</a>
+            <a href="#about" class="nav-item" data-cursor="link"><span class="nav-num">02</span>关于</a>
+            <a href="#douyin" class="nav-item" data-cursor="link"><span class="nav-num">03</span>动态</a>
+            <a href="#contact" class="nav-item" data-cursor="link"><span class="nav-num">04</span>联系</a>
+        </nav>
+        <div class="header-right">
+            <button class="theme-toggle" id="theme-toggle" data-cursor="link" aria-label="切换明暗主题">
+                <span class="theme-icon theme-icon-sun">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                </span>
+                <span class="theme-icon theme-icon-moon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </span>
+            </button>
+            <button class="menu-toggle" id="menu-toggle" data-cursor="link" aria-label="打开菜单">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 移动端全屏菜单 -->
+    <div class="menu-overlay" id="menu-overlay">
+        <nav class="menu-overlay-nav">
+            <a href="#works" class="menu-link" data-cursor="link"><span class="menu-num">01</span><span class="menu-text">作品</span></a>
+            <a href="#about" class="menu-link" data-cursor="link"><span class="menu-num">02</span><span class="menu-text">关于</span></a>
+            <a href="#douyin" class="menu-link" data-cursor="link"><span class="menu-num">03</span><span class="menu-text">动态</span></a>
+            <a href="#contact" class="menu-link" data-cursor="link"><span class="menu-num">04</span><span class="menu-text">联系</span></a>
+        </nav>
+        <div class="menu-overlay-footer">
+<!--            <span>江西 · 中国</span>-->
+            <span id="menu-time">--:--</span>
+        </div>
+    </div>
+
+    <main id="top">
+
+        <!-- ========== HERO ========== -->
+        <section class="hero" id="hero">
+            <div class="hero-frame">
+                <div class="hero-image" data-parallax="0.25">
+                    <div class="ph ph-hero" data-photo="hero"></div>
+                </div>
+<!--                <div class="hero-caption mono">-->
+<!--                    <span>N 24°26′ E 118°05′</span>-->
+<!--                    <span>f/8 · 1/250s · ISO 100</span>-->
+<!--                </div>-->
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+<!--                    <span class="hero-title-line" data-reveal-title>静水</span>-->
+<!--                    <span class="hero-title-line" data-reveal-title>流深<em>.</em></span>-->
+                </h1>
+                <p class="hero-eyebrow mono" data-reveal>PHOTOGRAPHY PORTFOLIO · 2024 — NOW</p>
+            </div>
+            <div class="hero-footer">
+                <div class="hero-scroll mono"><span class="hero-scroll-line"></span>SCROLL</div>
+            </div>
+        </section>
+
+        <!-- ========== 静态摄影主题文字带 ========== -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span class="marquee-item">风光摄影<i>◆</i></span>
+                <span class="marquee-item">人文纪实<i>◆</i></span>
+                <span class="marquee-item">星空银河<i>◆</i></span>
+                <span class="marquee-item">旅行探索<i>◆</i></span>
+                <span class="marquee-item">LANDSCAPE<i>◆</i></span>
+                <span class="marquee-item">STREET<i>◆</i></span>
+                <span class="marquee-item">ASTRO<i>◆</i></span>
+                <span class="marquee-item">JOURNEY<i>◆</i></span>
+            </div>
+        </div>
+
+        <!-- ========== 精选作品 · 横向画廊 ========== -->
+        <section class="gallery-section" id="works">
+            <div class="gallery-pin" id="gallery-pin">
+                <div class="section-head container-wide">
+                    <div class="section-head-left">
+                        <span class="section-num mono">01</span>
+                        <h2 class="section-heading">精选作品</h2>
+                    </div>
+                    <p class="section-desc">按住左右拖动，浏览全部作品。</p>
+                </div>
+
+                <div class="gallery-wrap" id="gallery-wrap">
+                    <div class="gallery-track" id="gallery-track">
+
+                        <figure class="g-card g-card-lg" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-dawn" data-photo="w1"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">001</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-street" data-photo="w2"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">002</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card g-card-sm" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-portrait" data-photo="w3"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">003</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card g-card-lg" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-astro" data-photo="w4"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">004</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-street" data-photo="w5"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">005</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card g-card-sm" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-dusk" data-photo="w6"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">006</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-dawn" data-photo="w7"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">007</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card g-card-lg" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-street" data-photo="w8"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">008</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-astro" data-photo="w9"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">009</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="g-card g-card-sm" data-cursor="link">
+                            <div class="g-image"><div class="ph ph-dusk" data-photo="w10"></div></div>
+                            <figcaption class="g-meta">
+                                <span class="g-num mono">010</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+                </div>
+
+                <div class="gallery-progress container-wide">
+                    <span class="mono" id="gallery-counter">01 / 10</span>
+                    <div class="gallery-progress-bar"><div class="gallery-progress-fill" id="gallery-progress-fill"></div></div>
+                    <span class="mono gallery-hint">←→ 按住拖动</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 系列索引列表 ========== -->
+        <section class="index-section">
+            <div class="container-wide">
+                <div class="section-head">
+                    <div class="section-head-left">
+                        <span class="section-num mono">※</span>
+                        <h2 class="section-heading">作品系列</h2>
+                    </div>
+                    <p class="section-desc">把镜头对准同一个方向足够久，<br>就成了系列。</p>
+                </div>
+
+                <ul class="index-list" id="index-list">
+                    <li class="index-row" data-cursor="link" data-series="landscape">
+                        <span class="index-no mono">S.01</span>
+                        <h3 class="index-name">风光</h3>
+                        <span class="index-cat">LANDSCAPE</span>
+                        <span class="index-arrow">→</span>
+                    </li>
+                    <li class="index-row" data-cursor="link" data-series="street">
+                        <span class="index-no mono">S.02</span>
+                        <h3 class="index-name">扫街</h3>
+                        <span class="index-cat">STREET</span>
+                        <span class="index-arrow">→</span>
+                    </li>
+                    <li class="index-row" data-cursor="link" data-series="portrait">
+                        <span class="index-no mono">S.03</span>
+                        <h3 class="index-name">人像</h3>
+                        <span class="index-cat">PORTRAIT</span>
+                        <span class="index-arrow">→</span>
+                    </li>
+                    <li class="index-row" data-cursor="link" data-series="astro">
+                        <span class="index-no mono">S.04</span>
+                        <h3 class="index-name">星空</h3>
+                        <span class="index-cat">ASTRO</span>
+                        <span class="index-arrow">→</span>
+                    </li>
+                    <li class="index-row" data-cursor="link" data-series="documentary">
+                        <span class="index-no mono">S.05</span>
+                        <h3 class="index-name">纪实</h3>
+                        <span class="index-cat">DOCUMENTARY</span>
+                        <span class="index-arrow">→</span>
+                    </li>
+                    <li class="index-row" data-cursor="link" data-series="macro">
+                        <span class="index-no mono">S.06</span>
+                        <h3 class="index-name">微距</h3>
+                        <span class="index-cat">MACRO</span>
+                        <span class="index-arrow">→</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== 关于 ========== -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head-left">
+                        <span class="section-num mono">02</span>
+                        <h2 class="section-heading">关于我</h2>
+                    </div>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-main">
+                        <p class="about-lede" data-reveal>
+                            一只相机爱好者，
+                            从第一次按下快门开始，相机就成了我看世界的方式。
+                        </p>
+                        <p class="about-body" data-reveal>
+                            相机是暂停时间的机器，让我有机会去捕捉那些稍纵即逝的瞬间。
+                            这个小站是我摄影之路的线上暗房，希望我能坚持更新。
+                        </p>
+
+                        <dl class="about-facts mono" data-reveal>
+<!--                            <div class="fact"><dt>坐标</dt><dd>江西 · 中国</dd></div>-->
+                            <div class="fact"><dt>器材</dt><dd>Nikon ZF / 30</dd></div>
+                            <div class="fact"><dt>题材</dt><dd>风光 · 人文 · 星空 · 微距</dd></div>
+                            <div class="fact"><dt>摄影经历</dt><dd>3 年</dd></div>
+                            <div class="fact"><dt>按下快门</dt><dd>50000+ 次</dd></div>
+<!--                            <div class="fact"><dt>足迹</dt><dd>20+ 省份</dd></div>-->
+                        </dl>
+                    </div>
+
+                    <div class="about-side" data-reveal>
+                        <div class="about-portrait">
+                             <div class="ph ph-portrait-v" data-photo="portrait"><span></span></div>
+                            <div class="about-portrait-caption mono">SELF · 2024</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 数据带 -->
+<!--                <div class="stats-band">-->
+<!--                    <div class="stat" data-reveal>-->
+<!--                        <span class="stat-num" data-count="3">0</span>-->
+<!--                        <span class="stat-label mono">年摄影经历</span>-->
+<!--                    </div>-->
+<!--                    <div class="stat" data-reveal>-->
+<!--                        <span class="stat-num" data-count="120" data-suffix="+">0</span>-->
+<!--                        <span class="stat-label mono">次出行拍摄</span>-->
+<!--                    </div>-->
+<!--                    <div class="stat" data-reveal>-->
+<!--                        <span class="stat-num" data-count="50000" data-suffix="+" data-format="wan">0</span>-->
+<!--                        <span class="stat-label mono">次按下快门</span>-->
+<!--                    </div>-->
+<!--                    <div class="stat" data-reveal>-->
+<!--                        <span class="stat-num" data-count="26">0</span>-->
+<!--                        <span class="stat-label mono">个踏足的省份</span>-->
+<!--                    </div>-->
+<!--                </div>-->
+            </div>
+        </section>
+
+        <!-- ========== 抖音作品 ========== -->
+        <section class="douyin-section" id="douyin">
+            <div class="container-wide">
+                <div class="section-head">
+                    <div class="section-head-left">
+                        <span class="section-num mono">03</span>
+                        <h2 class="section-heading">抖音作品</h2>
+                    </div>
+                    <div class="section-head-right">
+                        <p class="section-desc">随缘更新</p>
+                        <a href="https://v.douyin.com/H1oMLN2WyeE/" target="_blank" rel="noopener" class="section-link mono" data-cursor="link">@木狸 ↗</a>
+                    </div>
+                </div>
+
+                <div class="douyin-grid" id="douyin-grid"></div>
+            </div>
+        </section>
+
+        <!-- ========== 系列照片抽屉 ========== -->
+        <div class="drawer" id="series-drawer">
+            <button class="drawer-close" id="drawer-close" aria-label="关闭抽屉">×</button>
+            <div class="drawer-inner">
+                <h2 class="drawer-title" id="drawer-title">系列</h2>
+                <p class="drawer-desc mono" id="drawer-desc">点击任意照片查看大图</p>
+                <div class="drawer-grid" id="drawer-grid"></div>
+                <p class="drawer-empty mono" id="drawer-empty" style="display:none;">暂无照片，把照片放入对应文件夹后刷新页面。</p>
+            </div>
+        </div>
+
+        <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+        <!-- ========== 全屏展示 ========== -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox-close" id="lightbox-close" aria-label="关闭">×</button>
+            <button class="lightbox-prev" id="lightbox-prev" aria-label="上一张">‹</button>
+            <div class="lightbox-image" id="lightbox-image"></div>
+            <button class="lightbox-next" id="lightbox-next" aria-label="下一张">›</button>
+            <p class="lightbox-caption mono" id="lightbox-caption"></p>
+        </div>
+
+        <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+
+        <!-- ========== 结语 + 联系 ========== -->
+        <section class="contact-section" id="contact">
+            <div class="container-wide">
+                <h2 class="contact-title">
+                    <span data-reveal-title>一起去看</span>
+                    <span data-reveal-title>更大的世界<em>.</em></span>
+                </h2>
+                <p class="contact-sub" data-reveal>约拍 · 合作 · 或者只是聊聊摄影，都可以在下面这些平台找到我</p>
+
+                <div class="contact-socials" data-reveal>
+                    <a href="https://www.instagram.com/muli_888?avpt=MWloMHE0aTVweGMwbg%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="social-card-link" data-cursor="link">
+                        <span class="social-name">Instagram</span>
+                        <span class="social-handle mono">@muli_888</span>
+                        <span class="social-arrow">↗</span>
+                    </a>
+                    <a href="https://v.douyin.com/H1oMLN2WyeE/" target="_blank" rel="noopener" class="social-card-link" data-cursor="link">
+                        <span class="social-name">抖音</span>
+                        <span class="social-handle mono">@木狸</span>
+                        <span class="social-arrow">↗</span>
+                    </a>
+                    <a href="https://500px.com.cn/muli017" target="_blank" rel="noopener" class="social-card-link" data-cursor="link">
+                        <span class="social-name">500px</span>
+                        <span class="social-handle mono">@muli017</span>
+                        <span class="social-arrow">↗</span>
+                    </a>
+                    <a href="http://www.cnu.cc/users/1823918" target="_blank" rel="noopener" class="social-card-link" data-cursor="link">
+                        <span class="social-name">视觉联盟</span>
+                        <span class="social-handle mono">CNU · 1823918</span>
+                        <span class="social-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <div class="container-wide footer-inner">
+            <span class="footer-logo">lNan<span>.</span></span>
+            <span class="footer-note mono">© 2026 lNan · 用镜头记录生活的每一个瞬间</span>
+            <span class="footer-time mono" id="footer-time">XIAMEN · --:--</span>
+        </div>
+    </footer>
+
+    <script src="main.js?v=20261126-3"></script>
+</body>
+</html>

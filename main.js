@@ -18,18 +18,18 @@
    portrait  → 「关于我」里的肖像照
    ============================================================ */
 const PHOTOS = {
-    hero:     'photos/DSC_2793.jpg',   // 首页顶部主图
+    hero:     'photos/top.jpg',   // 首页顶部主图
     w1:       'photos/1.jpg',   // 精选作品 001
-    w2:       'photos/DSC_2820.jpg',   // 精选作品 002
+    w2:       'photos/2.jpg',   // 精选作品 002
     w3:       'photos/3.jpg',   // 精选作品 003
-    w4:       'photos/IMG_3411.jpg',   // 精选作品 004
-    w5:       'photos/DSC_5526.jpg', // 精选作品 005
-    w6:       'photos/DSC_5539.jpg',   // 精选作品 006
-    w7:       'photos/DSC_7413.jpg',   // 精选作品 007
-    w8:       'photos/DSC_7382.jpg',   // 精选作品 008
-    w9:       'photos/DSC_3239.jpg',   // 精选作品 009
-    w10:      'photos/DSC_3382.jpg',   // 精选作品 010
-    portrait: 'photos/DSC_8790.NEF',   // 关于我肖像
+    w4:       'photos/4.jpg',   // 精选作品 004
+    w5:       'photos/10.jpg', // 精选作品 005
+    w6:       'photos/6.jpg',   // 精选作品 006
+    w7:       'photos/5.jpg',   // 精选作品 007
+    w8:       'photos/7.jpg',   // 精选作品 008
+    w9:       'photos/9.jpg',   // 精选作品 009
+    w10:      'photos/8.jpg',   // 精选作品 010
+    portrait: 'photos/11.NEF',   // 关于我肖像
 };
 
 
@@ -46,10 +46,10 @@ const PHOTOS = {
    可以增删对象，页面会按数组顺序自动生成卡片。
    ============================================================ */
 const DOUYIN_WORKS = [
-    { link: '', cover: 'photos/DSC_7006.jpg', title: '枫叶' },
-    { link: '', cover: 'photos/4.jpg', title: '登山' },
-    { link: '', cover: 'photos/DSC_0612.jpg', title: '日出' },
-    { link: '', cover: 'photos/IMG_3411.jpg', title: '东山岛' },
+    { link: '', cover: 'photos/12.jpg', title: '枫叶' },
+    { link: '', cover: 'photos/13.jpg', title: '登山' },
+    { link: '', cover: 'photos/4.jpg', title: '东山岛' },
+    { link: '', cover: 'photos/6.jpg', title: '香港' },
 ];
 /* ============================================================
    ★★★ 系列照片文件夹配置 ★★★

@@ -22,10 +22,10 @@ const PHOTOS = {
     w1:       'photos/1.jpg',   // 精选作品 001
     w2:       'photos/DSC_2820.jpg',   // 精选作品 002
     w3:       'photos/3.jpg',   // 精选作品 003
-    w4:       'photos/DSC_5539.jpg',   // 精选作品 004
+    w4:       'photos/IMG_3411.JPG',   // 精选作品 004
     w5:       'photos/DSC_5526.JPG', // 精选作品 005
-    w6:       'photos/DSC_7413.jpg',   // 精选作品 006
-    w7:       'photos/DSC_0384.JPG',   // 精选作品 007
+    w6:       'photos/DSC_5539.jpg',   // 精选作品 006
+    w7:       'photos/DSC_7413.JPG',   // 精选作品 007
     w8:       'photos/DSC_7382.jpg',   // 精选作品 008
     w9:       'photos/DSC_3239.jpg',   // 精选作品 009
     w10:      'photos/DSC_3382.jpg',   // 精选作品 010
@@ -49,7 +49,7 @@ const DOUYIN_WORKS = [
     { link: '', cover: 'photos/DSC_7006.jpg', title: '枫叶' },
     { link: '', cover: 'photos/4.jpg', title: '登山' },
     { link: '', cover: 'photos/DSC_0612.JPG', title: '日出' },
-    { link: '', cover: 'photos/DSC_0384.jpg', title: '东山岛' },
+    { link: '', cover: 'photos/IMG_3411.JPG', title: '东山岛' },
 ];
 /* ============================================================
    ★★★ 系列照片文件夹配置 ★★★

@@ -1321,6 +1321,14 @@ html.theme-fading *::after {
     letter-spacing: 0.05em;
 }
 
+.fact-line {
+    display: inline;
+}
+
+.fact-line + .fact-line::before {
+    content: " · ";
+}
+
 .about-portrait {
     position: relative;
 }
@@ -1792,6 +1800,15 @@ html.theme-fading *::after {
     .about-facts {
         gap: 1.25rem 1.5rem;
         padding: 1.5rem 0;
+    }
+
+    .fact-line {
+        display: block;
+        white-space: nowrap;
+    }
+
+    .fact-line + .fact-line::before {
+        content: none;
     }
 
     .about-portrait .ph { aspect-ratio: 4 / 5; }

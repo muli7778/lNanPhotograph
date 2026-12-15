@@ -538,6 +538,11 @@ html.theme-fading *::after {
     100% { transform: translateX(100%); }
 }
 
+/* 移动端首屏下滑指引 */
+.hero-scroll-cue {
+    display: none;
+}
+
 /* ---------- 静态摄影主题文字带 ---------- */
 .marquee {
     overflow: hidden;
@@ -1683,6 +1688,44 @@ html.theme-fading *::after {
         left: calc(1.25rem + env(safe-area-inset-left));
         right: calc(1.25rem + env(safe-area-inset-right));
         bottom: calc(1.5rem + env(safe-area-inset-bottom));
+    }
+
+    .hero-scroll { display: none; }
+
+    .hero-scroll-cue {
+        position: absolute;
+        left: 50%;
+        bottom: calc(1.25rem + env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        z-index: 4;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 0.5rem;
+        pointer-events: none;
+        animation: cueIn 0.9s var(--ease-io) 0.6s both;
+    }
+
+    .hero-scroll-cue-bar {
+        display: block;
+        width: 46px;
+        height: 4px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.85);
+        box-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+        animation: cueSwipe 2s var(--ease-io) infinite;
+    }
+
+    @keyframes cueIn {
+        from { opacity: 0; transform: translate(-50%, 8px); }
+        to { opacity: 1; transform: translate(-50%, 0); }
+    }
+
+    @keyframes cueSwipe {
+        0% { transform: translateY(6px); opacity: 0; }
+        25% { opacity: 1; }
+        70% { transform: translateY(-8px); opacity: 1; }
+        100% { transform: translateY(-12px); opacity: 0; }
     }
 
     /* 文字带 */

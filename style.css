@@ -1703,7 +1703,12 @@ html.theme-fading *::after {
         justify-content: center;
         padding-bottom: 0.5rem;
         pointer-events: none;
-        animation: cueIn 0.9s var(--ease-io) 0.6s both;
+        opacity: 0;
+    }
+
+    /* 幕布（0.9s 上移）收起后再淡入 */
+    body.loaded .hero-scroll-cue {
+        animation: cueIn 0.9s var(--ease-io) 0.9s both;
     }
 
     .hero-scroll-cue-bar {
@@ -1722,10 +1727,9 @@ html.theme-fading *::after {
     }
 
     @keyframes cueSwipe {
-        0% { transform: translateY(6px); opacity: 0; }
-        25% { opacity: 1; }
-        70% { transform: translateY(-8px); opacity: 1; }
-        100% { transform: translateY(-12px); opacity: 0; }
+        0% { transform: translateY(4px); opacity: 1; }
+        50% { transform: translateY(-6px); opacity: 0.85; }
+        100% { transform: translateY(4px); opacity: 1; }
     }
 
     /* 文字带 */
@@ -2003,4 +2007,5 @@ html.theme-fading *::after {
         transition-duration: 0.01ms !important;
     }
     html { scroll-behavior: auto; }
+    .hero-scroll-cue { opacity: 1; animation: none !important; }
 }
